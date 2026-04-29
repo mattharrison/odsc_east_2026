@@ -5,7 +5,7 @@ https://github.com/mattharrison/odsc_east_2026
 ## Contents
 
 - **Notebooks**:
-  - `catboost/catboost.ipynb`: "Slides" for Catboost
+  - `beyondvibe`: "Slides" for Beyond Vibe Coding
   - `polars/Idiomatic Polars.ipynb` : "Slides" for Polars
 - **Environment Setup**: Instructions for running these notebooks in various environments (locally, Codespaces, and Google Colab).
 
